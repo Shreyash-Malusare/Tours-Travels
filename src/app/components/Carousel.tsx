@@ -6,12 +6,12 @@ import { Draggable } from "gsap/Draggable";
 gsap.registerPlugin(Draggable);
 
 const images = [
-    "/images/A1.jpeg",
-    "/images/A2.jpeg",
-    "/images/A3.jpeg",
-    "/images/A4.jpeg",
-    "/images/A5.jpeg",
-    "/images/A6.jpeg",
+    "/images/Gallery1.jpg",
+    "/images/Gallery2.png",
+    "/images/Gallery3.png",
+    "/images/Gallery4.png",
+    "/images/Gallery5.png",
+    "/images/Gallery6.png",
 ];
 
 const debounce = (func: Function, wait = 100) => {
@@ -117,7 +117,7 @@ const Carousel: React.FC = () => {
     }, []);
 
     return (
-        <div className="w-full h-screen overflow-hidden bg-black relative select-none [transform-style:preserve-3d]">
+        <div className="w-full h-screen overflow-hidden bg-[#1A1A1D] relative select-none [transform-style:preserve-3d]">
             <div
                 className="
           absolute top-1/2 left-1/2 select-none [transform-style:preserve-3d]

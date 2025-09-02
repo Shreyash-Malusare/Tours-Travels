@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 
 export default function Hero() {
@@ -15,7 +16,7 @@ export default function Hero() {
                     <h2 className="text-xl sm:text-2xl font-semibold text-center lg:text-left">
                         Romania – Into the Wild Carpathians
                     </h2>
-                    <p className="text-base sm:text-lg leading-none text-justify">
+                    <p className="text-base sm:text-2xl leading-none text-wrap">
                         Step into a land where time slows down and myths come alive—Romania’s
                         Carpathian wilderness is a road trip like no other. Navigate through untouched
                         mountain passes, dense pine forests, and cobblestone villages that echo with
